@@ -344,6 +344,12 @@ main ul {
   object-fit: cover;
   display: block;
 }
+.services-hero img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
 
 .services {
   max-width: 1200px;
@@ -701,6 +707,9 @@ footer .fineprint {
   .services-hero video {
     height: 300px;
   }
+  .services-hero img {
+  height: 300px;
+}
 }
 css
 
